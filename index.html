@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Furry & Guy — pet grooming, bath and spa, and vet consultation.">
+  <title>Furry &amp; Guy | Pet Grooming & Wellness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Furry and Guy home">
+      <img src="assets/logo.png" alt="Furry & Guy — Pet Grooming, Bath & Spa, Vet Consultation">
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact" class="nav-cta">Contact Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">A little extra love for every paw</span>
+        <h1>Happy pets.<br><em>Healthy, beautiful</em> coats.</h1>
+        <p>Thoughtful grooming, relaxing baths and spa care, and friendly vet consultations — because your furry family deserves the very best.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact">Book an Appointment</a>
+          <a class="button button-light" href="#about">Discover Our Care</a>
+        </div>
+        <div class="hero-note"><span class="paw">✦</span> Gentle hands. Happy tails. Every visit.</div>
+      </div>
+      <div class="hero-art">
+        <div class="art-orbit"></div>
+        <div class="pet-emoji" aria-hidden="true">🐶</div>
+        <div class="floating-card"><span>♡</span><div><strong>Care that feels like family</strong><small>For every wag, purr &amp; nuzzle</small></div></div>
+        <div class="bubble bubble-one">🐾</div>
+        <div class="bubble bubble-two">✦</div>
+      </div>
+    </section>
+
+    <section class="services section-pad">
+      <div class="section-heading">
+        <span class="eyebrow">What we do</span>
+        <h2>Care from nose to tail</h2>
+        <p>Everything your companion needs to look good, feel good, and stay well.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">✂</div><h3>Pet Grooming</h3><p>Fresh trims, tidy paws and coat care tailored to your pet.</p><a href="#contact">Explore grooming ↗</a></article>
+        <article class="service-card featured"><div class="service-icon">🫧</div><h3>Bath &amp; Spa</h3><p>A soothing clean-up with a little pampering and lots of care.</p><a href="#contact">Explore spa care ↗</a></article>
+        <article class="service-card"><div class="service-icon">＋</div><h3>Vet Consultation</h3><p>Friendly guidance to help you make informed care decisions.</p><a href="#contact">Ask about a visit ↗</a></article>
+      </div>
+    </section>
+
+    <section class="about section-pad" id="about">
+      <div class="about-visual"><div class="about-circle"><span>🐾</span><strong>Love is in<br>every detail.</strong></div><div class="about-sticker">Furry<br><b>♡</b><br>Friends</div></div>
+      <div class="about-copy"><span class="eyebrow">A little about us</span><h2>More than a makeover.<br><em>It’s care.</em></h2><p>At Furry &amp; Guy, we believe every pet deserves patience, kindness and personal attention. From a refreshing bath to a neat new trim, our goal is to make every visit a positive experience for pets and their people.</p><p>We’re here to make pet care simpler, happier and full of tail wags.</p><a class="text-link" href="#contact">Come say hello <span>→</span></a></div>
+    </section>
+
+    <section class="blog section-pad" id="blog">
+      <div class="section-heading blog-heading"><div><span class="eyebrow">The Furry journal</span><h2>Little tips for lovely pets</h2></div><p>Helpful reads for happier, healthier companions.</p></div>
+      <div class="blog-grid">
+        <article class="blog-card"><div class="blog-art blog-art-one">🛁</div><div class="blog-content"><span class="post-meta">GROOMING · 4 MIN READ</span><h3>How often should you bathe your pet?</h3><p>A simple guide to keeping your pet’s coat fresh without overdoing bath time.</p><a href="#contact">Read more ↗</a></div></article>
+        <article class="blog-card"><div class="blog-art blog-art-two">🐕</div><div class="blog-content"><span class="post-meta">WELLNESS · 3 MIN READ</span><h3>Making grooming a happy habit</h3><p>Small, positive steps can help your furry friend feel relaxed during grooming.</p><a href="#contact">Read more ↗</a></div></article>
+        <article class="blog-card"><div class="blog-art blog-art-three">🐾</div><div class="blog-content"><span class="post-meta">PET PARENTING · 5 MIN READ</span><h3>Everyday paw-care basics</h3><p>What to look for when checking your pet’s paws, nails and little toe beans.</p><a href="#contact">Read more ↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="contact-copy"><span class="eyebrow">Let’s make tails wag</span><h2>Your pet’s next<br><em>happy day</em> starts here.</h2><p>Have a question or want to schedule a visit? Send us a message and our team will be happy to help.</p><div class="contact-detail"><span>✉</span><div><small>Email us</small><strong>hello@furryandguy.com</strong></div></div><div class="contact-detail"><span>⌖</span><div><small>Visit us</small><strong>Add your business address here</strong></div></div><p class="small-note">Replace the sample contact details with your actual business information.</p></div>
+      <form class="contact-form" id="contactForm">
+        <h3>Send us a message</h3>
+        <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="e.g. Alex" required>
+        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="pet">Pet’s name (optional)</label><input id="pet" name="pet" type="text" placeholder="Your furry friend's name">
+        <label for="message">How can we help?</label><textarea id="message" name="message" rows="4" placeholder="Tell us what your pet needs..." required></textarea>
+        <button class="button button-primary submit-button" type="submit">Send Message <span>→</span></button>
+        <p class="form-note" id="formNote" role="status">This demo form needs to be connected to an email or form service to receive messages.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="footer-brand"><img src="assets/logo.png" alt=""> <span>Furry <b>&amp;</b> Guy</span></a>
+    <p>Made with love for the paws that make life better. <span>© <span id="year"></span> Furry &amp; Guy.</span></p>
+    <a href="#home" class="back-top">Back to top ↑</a>
+  </footer>
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('contactForm').addEventListener('submit', event => {
+      event.preventDefault();
+      document.getElementById('formNote').textContent = 'Thanks! This is a front-end demo — connect a form service to receive enquiries.';
+    });
+  </script>
+</body>
+</html>
